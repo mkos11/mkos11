@@ -23,7 +23,7 @@
 
 
 
-I'm Mrunal, an undergraduate student in Electronics Engineering at Sinhgad Institute of Technology 🎓.
+I'm Mrunal, an Data Engineer with enthuastic about New Technolgy🎓.
 
 - 🔭 I’m currently working on a Data Related Projects!
 - 🌱 I’m a passionate Data Engineering 🤣.
