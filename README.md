@@ -74,6 +74,7 @@ I'm Mrunal, an Data Engineer with enthuastic about New Technolgy🎓.
 <h2 align="center">My Certifications:</h2>
 
 <ul>
+  <li><a href= https://credentials.databricks.com/4c55b8cb-17c7-4d2c-b814-71a35ebfd566#acc.O7FAMpK9"target="_blank">Data Engineer Associate</a></li>
   <li><a href="https://www.freecodecamp.org/certification/Mykos/front-end-development-libraries" target="_blank">Front End Development Libraries</a></li>
   <li><a href="https://www.freecodecamp.org/certification/Mykos/responsive-web-design" target="_blank">Responsive Web Design</a></li>
   <li><a href="https://www.freecodecamp.org/certification/Mykos/javascript-algorithms-and-data-structures" target="_blank">JavaScript Algorithms and Data Structures</a></li>
