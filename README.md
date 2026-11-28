@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="./Neon_Green_GitHub_Chibi_Banner.png" alt="Mrunal Waykos - Data Engineer" width="100%">
-</p>
+
 <h1 align="center">Hi there! 🙋 My Name is Mrunal Waykos <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"></h1>
 
  <img src="https://i.pinimg.com/originals/01/63/6c/01636c5434cd0462086620c60fdfec16.gif" width="50px">Hello<img src="https://media.giphy.com/media/12oufCB0MyZ1Go/giphy.gif" width="50">
