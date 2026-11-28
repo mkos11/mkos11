@@ -85,9 +85,9 @@ I'm Mrunal, an Data Engineer with enthuastic about New Technolgy🎓.
 <h2 align="center">Skills and Technologies 🛠️</h2>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Assembly%20-%23525252.svg?logo=mega&logoColor=white">
+  <img src="https://img.shields.io/badge/Spark%20-%23525252.svg?logo=mega&logoColor=white">
   <img src="https://img.shields.io/badge/Python%20-%233776AB.svg?logo=python&logoColor=white">
-  <img src="https://img.shields.io/badge/Angular%20-%23DD0031.svg?logo=angular&logoColor=white">
+  <img src="https://img.shields.io/badge/SQL%20-%23DD0031.svg?logo=angular&logoColor=white">
 </p>
 
 [website]: https://www.youtube.com/watch?v=dQw4w9WgXcQ
