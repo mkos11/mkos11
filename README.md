@@ -69,7 +69,10 @@ I'm Mrunal, an Data Engineer with enthuastic about New Technolgy🎓.
   <a href="https://codepen.io/your-work" target="_blank">
     <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codepen.svg" alt="mrunalwaykos" height="30" width="40" />
   </a>
-</p>
+<p align="center">
+<a href="https://www.linkedin.com/in/mrunal-waykos-8a81081a0/">
+  <img src="https://img.shields.io/badge/LinkedIn-%230A66C2.svg?&style=flat-square&logo=linkedin&logoColor=white">
+</a>
 
 
 <h2 align="center">My Certifications:</h2>
